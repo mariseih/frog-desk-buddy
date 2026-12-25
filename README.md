@@ -10,11 +10,11 @@ Print the fit check first. It is small and shows whether your board fits before 
 
 | Part | Quantity | Color | Walls | Infill | Files |
 |---|---|---|---|---|---|
-| Fit check | 1 | any | 2 | 15 % | [STL](STL/Frog_Fit_Test.stl), [3MF](3MF_Bambu_P2S/Frog_0_Fit_Test_green.3mf) |
-| Body | 1 | green | 3 | 60 % | [STL](STL/Frog_Body.stl), [3MF](3MF_Bambu_P2S/Frog_1_Body_green.3mf) |
-| Back cover | 1 | green | 4 | 40 % | [STL](STL/Frog_Back_Cover.stl), [3MF](3MF_Bambu_P2S/Frog_2_Back_Cover_green.3mf) |
-| Eye | 2 | white | 3 | 100 % | [STL](STL/Frog_Eye_White_x2.stl), [3MF](3MF_Bambu_P2S/Frog_3_Eyes_white.3mf) |
-| Pupil | 2 | black | 3 | 100 % | [STL](STL/Frog_Pupil_Black_x2.stl), [3MF](3MF_Bambu_P2S/Frog_4_Pupils_black.3mf) |
+| Fit check | 1 | any | 2 | 15 % | [STL](stl/frog_fit_check.stl), [3MF](3mf/frog_fit_check.3mf) |
+| Body | 1 | green | 3 | 60 % | [STL](stl/frog_body.stl), [3MF](3mf/frog_body.3mf) |
+| Back cover | 1 | green | 4 | 40 % | [STL](stl/frog_back_cover.stl), [3MF](3mf/frog_back_cover.3mf) |
+| Eye | 2 | white | 3 | 100 % | [STL](stl/frog_eye.stl), [3MF](3mf/frog_eyes.3mf) |
+| Pupil | 2 | black | 3 | 100 % | [STL](stl/frog_pupil.stl), [3MF](3mf/frog_pupils.3mf) |
 
 You also need four stick-on rubber feet, 8 mm round and 2 mm high.
 
