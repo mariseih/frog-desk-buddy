@@ -39,9 +39,7 @@ Keep the 60 % infill for the body. Its weight keeps the stand steady.
 
 ## Editing
 
-**Nice tip:** If you want to change the frog, try [Layerling](https://layerling.com/). It is a free 3D CAD tool that runs in your browser, without an account. It opens the STL and 3MF files from this repository and exports them again for printing.
-
-This is a personal recommendation, not a paid one.
+**Nice tip:** If you want to change the frog, try [Layerling](https://layerling.com/). It is a free 3D CAD tool that runs in your browser, without an account. It opens the STL and 3MF files from this repository and exports them again for printing. (This is a personal recommendation, not a paid one.)
 
 ## Before use
 
