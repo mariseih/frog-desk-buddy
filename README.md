@@ -35,8 +35,6 @@ Keep the 60 % infill for the body. Its weight keeps the stand steady.
 
 Remove the microSD card before fitting the board.
 
-The stability was only simulated, with the rubber feet and 60 % infill. The snap-fit cover and the eye fit are untested. Have someone with experience check the design first.
-
 ## License
 
 [CC BY-NC 4.0](LICENSE), Copyright (c) 2026 [mariseih](https://github.com/mariseih). You may share and adapt the model with attribution, but not use it commercially.
