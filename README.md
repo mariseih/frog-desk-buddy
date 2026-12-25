@@ -4,6 +4,14 @@ A 3D-printed, frog-shaped desk stand for the "Cheap Yellow Display" (ESP32-2432S
 
 It was made for the [CYD Time Clock](https://github.com/mariseih/cyd-time-clock), a touchscreen time clock with microSD logging and Telegram notifications. The software and its installation guide are in that repository.
 
+![Frog Desk Buddy, front view from the side](docs/frog_hero.jpg)
+
+| Front | Back |
+|---|---|
+| ![Front view](docs/frog_front.jpg) | ![Back view with cover](docs/frog_back.jpg) |
+
+*Rendered preview images, created with AI*
+
 ## Parts
 
 Print the fit check first. It is small and shows whether your board fits before you start the large body.
