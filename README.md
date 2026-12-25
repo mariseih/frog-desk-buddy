@@ -43,8 +43,8 @@ Remove the microSD card before fitting the board.
 
 ## License
 
-[CC BY-NC 4.0](LICENSE), Copyright (c) 2026 [mariseih](https://github.com/mariseih). You may share and adapt the model with attribution, but not use it commercially.
+Copyright (c) 2026 [mariseih](https://github.com/mariseih). The 3D models and images are licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). You may share and adapt them with attribution, but not use them commercially. See [LICENSE](LICENSE) for the full text.
 
 ---
 
-<p align="center"><em>The 3D-printed frog stand was designed with the help of Claude (Anthropic), based on my own sketch and measurements.</em></p>
+<p align="center"><em>The frog was designed with the help of Claude (Anthropic), based on my own sketch and measurements.</em></p>
