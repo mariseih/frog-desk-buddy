@@ -28,8 +28,10 @@ You also need four stick-on rubber feet, 8 mm round and 2 mm high.
 
 - Material: PLA
 - Layer height: 0.2 mm
-- Supports: none
+- Supports: usually none
 - Orientation: already set
+
+The parts are designed to print without supports. This can vary between printers, so check the preview in your slicer and add supports if your printer needs them.
 
 The 3MF files are the easiest way to print. They include the wall and infill settings and already contain two eyes and two pupils. Choose your printer, nozzle and filament in Bambu Studio and check the settings before you start.
 
