@@ -8,7 +8,7 @@ It was made for the [CYD Time Clock](https://github.com/mariseih/cyd-time-clock)
 |---|---|---|
 | ![Front view](docs/frog_front.jpg) | ![Front view from the side](docs/frog_hero.jpg) | ![Back view with cover](docs/frog_back.jpg) |
 
-*Rendered preview images, created with AI*
+*Rendered preview images, created with AI. The actual result may differ.*
 
 ## Parts
 
