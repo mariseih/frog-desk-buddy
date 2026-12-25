@@ -41,7 +41,11 @@ Keep the 60 % infill for the body. Its weight keeps the stand steady.
 
 ## Before use
 
-Remove the microSD card before fitting the board.
+Unplug the USB-C cable and remove the microSD card before fitting the board.
+
+**Safety:** Electronics can get warm, and PLA softens at around 60 °C. Keep the ventilation slots free and keep the stand away from heat and direct sunlight. Keep an eye on the device while it is powered, and do not leave it running unattended. Unplug it right away if it gets hot, smells or changes shape.
+
+**Disclaimer:** This is a non-commercial hobby project. It is provided as is, without any warranty, and has not been professionally tested or certified. You print, build and use it at your own risk. To the extent permitted by law, no liability is accepted for any damage or injury.
 
 ## License
 
