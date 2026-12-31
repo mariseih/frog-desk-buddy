@@ -35,7 +35,7 @@ The parts are designed to print without supports. This can vary between printers
 
 **Bambu Lab users:** The frog is also on [MakerWorld](https://makerworld.com/en/models/3919529-frog-desk-buddy-stand-for-cyd#profileId-4554696), with a print profile for Bambu Studio. I printed it on a Bambu Lab P2S.
 
-The 3MF files are the easiest way to print. They include the wall and infill settings and already contain two eyes and two pupils. Choose your printer, nozzle and filament in Bambu Studio and check the settings before you start.
+The 3MF files are the easiest way to print. They include the wall and infill settings and already contain two eyes and two pupils. Choose your printer, nozzle and filament in Bambu Studio. Not every slicer applies the included settings, so compare walls and infill with the table before you start.
 
 The STL files hold no print settings, so enter the walls and infill from the table in your slicer. Each file contains one piece, so print the eye and the pupil twice.
 
