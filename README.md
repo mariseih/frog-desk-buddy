@@ -39,7 +39,7 @@ The 3MF files are the easiest way to print. They include the wall and infill set
 
 The STL files hold no print settings, so enter the walls and infill from the table in your slicer. Each file contains one piece, so print the eye and the pupil twice.
 
-Keep the 60 % infill for the body. Its weight keeps the stand steady.
+The 60 % infill makes the body very sturdy, and its weight keeps the stand steady. Less infill would probably work too, but I haven't tried it. The frog will be lighter.
 
 **Nice tip:** If you want to change the frog, try [Layerling](https://layerling.com/). It is a free 3D CAD tool that runs in your browser, without an account. It opens the STL and 3MF files from this repository and exports them again for printing. (This is a personal recommendation, not a paid one.)
 
