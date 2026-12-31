@@ -33,6 +33,8 @@ You also need four stick-on rubber feet, 8 mm round and 2 mm high.
 
 The parts are designed to print without supports. This can vary between printers, so check the preview in your slicer and add supports if your printer needs them.
 
+**Bambu Lab users:** The frog is also on [MakerWorld](https://makerworld.com/en/models/3919529-frog-desk-buddy-stand-for-cyd#profileId-4554696), with a print profile for Bambu Studio. I printed it on a Bambu Lab P2S.
+
 The 3MF files are the easiest way to print. They include the wall and infill settings and already contain two eyes and two pupils. Choose your printer, nozzle and filament in Bambu Studio and check the settings before you start.
 
 The STL files hold no print settings, so enter the walls and infill from the table in your slicer. Each file contains one piece, so print the eye and the pupil twice.
